@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #f8fafc; /* Slate 50 Main Background */
+  --color-brand-secondary: #ffffff; /* White Cards */
+  --color-brand-accent: #2563eb; /* Blue 600 */
+  --color-brand-text: #0f172a; /* Slate 900 Text */
+  --color-brand-muted: #64748b; /* Slate 500 Muted Text */
+  --color-brand-border: #e2e8f0; /* Slate 200 Borders */
+
+  --font-sans: 'Inter', sans-serif;
+}
+
+@keyframes progress {
+  0% { transform: scaleX(0); }
+  100% { transform: scaleX(1); }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-brand-primary);
+  color: var(--color-brand-text);
+}
